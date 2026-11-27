@@ -85,7 +85,6 @@ Windows runtime cheat for ROB RUN on PC
 - Disable Visual Distortion
 - Instant Server Switch
 
-*Functionality has not been independently verified.*
 
 ---
 
